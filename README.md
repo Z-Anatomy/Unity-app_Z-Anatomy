@@ -21,7 +21,7 @@ HUMAN:
 - FBX: [`Z-Anatomy PC/Assets/Models/1.0 Models`](https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/PC-Version/Z-Anatomy%20PC/Assets/Models/1.0%20Models)
 
 CAT:
-- Blender (.blend): [Google Drive folder](https://drive.proton.me/urls/HX9DGS1W5G#uH9XI9NwfpAo)
+- Blender (.blend): [Drive Proton folder](https://drive.proton.me/urls/HX9DGS1W5G#uH9XI9NwfpAo)
 - FBX: [`Z-Anatomy PC/Assets/Models/Fbx chat`](https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/PC-Version/Z-Anatomy%20PC/Assets/Models/Fbx%20chat)
 
 ## License
