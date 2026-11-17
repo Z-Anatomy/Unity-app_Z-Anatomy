@@ -30,7 +30,7 @@ CAT:
 
 This work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa].
 
-Authorship, credits and the full licensing terms of each component (application, models, content) are described in the [Z-LICENSE document](https://docs.google.com/document/d/1peWW_7IiVgTTAwcI_auv38YSJ6qGWRuTMxzzhkRpXIk/edit?tab=t.0) and in the [LICENSE](LICENSE) file.
+Authorship, credits and the full licensing terms of each component (application, models, content) are described in the [Z-LICENSE document](https://docs.google.com/document/d/1peWW_7IiVgTTAwcI_auv38YSJ6qGWRuTMxzzhkRpXIk/edit?tab=t.0).
 
 [![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
 
